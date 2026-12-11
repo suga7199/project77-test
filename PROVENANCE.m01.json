@@ -1,0 +1,15 @@
+{
+ "purpose": "Verbatim extract of the 11 Phetchabun (province_code 67) district features. No geometry or property was edited, added or generated.",
+ "source_repo": "https://github.com/GeoThai/boundaries",
+ "source_tag": "v2026.12.7",
+ "source_commit": "ee8004c272f8586ebb95bd9c4eceaab56038c628",
+ "source_file": "districts.geojson",
+ "source_file_sha256": "6c52e6c12bccdb7abeb67216f0dd28d3a6d4342b9d93e270e37b2f546def6d75",
+ "extract_file": "districts-67.geojson",
+ "extract_sha256": "1ad61cfbc4582d1ce15e38b7f387ccc4c5b5812dbd7bb53ef66cdb897da8e690",
+ "upstream_original_source": "OCHA COD-AB Thailand (https://data.humdata.org/dataset/cod-ab-tha), drawn by Royal Thai Survey Department; upstream file sha256 cc62b47b3d38a83b958673c3dc6ec888326180aa437b2cd9224d7a8b1eff64aa (as_of 2026-01-26)",
+ "license_shapes": "CC BY 3.0 IGO (see LICENSE)",
+ "license_codes_names": "CC BY 4.0 (GeoThai/data)",
+ "changes_by_geothai_upstream": "renamed p-codes to DOPA codes; simplified lines to 5% of points; dissolved district shapes from subdistrict layer",
+ "changes_by_project77": "filtered to province_code 67 only"
+}

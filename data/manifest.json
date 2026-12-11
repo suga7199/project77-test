@@ -1,0 +1,358 @@
+{
+ "schema": 1,
+ "generated_by": "scripts/build_data.py",
+ "feature_edits": "none (features copied verbatim; only file grouping and compact JSON serialisation)",
+ "sources": {
+  "boundaries": {
+   "repo": "https://github.com/GeoThai/boundaries",
+   "tag": "v2026.12.7",
+   "commit": "ee8004c272f8586ebb95bd9c4eceaab56038c628",
+   "provinces_sha256": "26741e78228724f03f39c35648027034c75faaeb4fed6db0cb0b44e517a93eac",
+   "districts_sha256": "6c52e6c12bccdb7abeb67216f0dd28d3a6d4342b9d93e270e37b2f546def6d75",
+   "upstream_generated_at": "2026-12-07T13:59:36.409Z",
+   "upstream_simplify": "weighted 5% keep-shapes",
+   "upstream_original": [
+    {
+     "id": "ocha-cod-ab-tha",
+     "url": "https://data.humdata.org/dataset/d24bdc45-eb4c-4e3d-8b16-44db02667c27/resource/10dde461-b781-4904-9559-7deb3e960913/download/tha_admin_boundaries.shp.zip",
+     "sha256": "cc62b47b3d38a83b958673c3dc6ec888326180aa437b2cd9224d7a8b1eff64aa",
+     "as_of": "2026-01-26",
+     "license": "CC-BY-3.0-IGO"
+    }
+   ]
+  },
+  "names_codes": {
+   "repo": "https://github.com/GeoThai/data",
+   "commit": "4c8338d7502aa25e160c705491a4ce6a87ef5b36",
+   "datapackage_version": "2026.12.7",
+   "note": "no git tag on this commit; pinned by commit"
+  }
+ },
+ "counts": {
+  "provinces": 77,
+  "districts": 928
+ },
+ "validation": {
+  "province_id_set": "equals hand-written DOPA-scheme list of 77",
+  "district_id_set": "equals GeoThai/data districts.json (same version) and upstream manifest count",
+  "geometry": "closed rings, finite lon/lat inside [97,5,106,21], shapely is_valid"
+ },
+ "files": {
+  "provinces.geojson": {
+   "bytes": 2296600,
+   "sha256": "1049e347ed0e075579d33ca4582e07583b22bda07ecc94bdd9ba11297c254429"
+  },
+  "districts/10.geojson": {
+   "bytes": 51621,
+   "sha256": "1ac8f873cb786a2cf9ecfd439ae1e11c526a8fe0bbe28285c4d32b2347b462e6"
+  },
+  "districts/11.geojson": {
+   "bytes": 18730,
+   "sha256": "7e6c9521961cf71ef33f15773c2e1e573235e7dd153e26402e93888e94c2b90f"
+  },
+  "districts/12.geojson": {
+   "bytes": 13009,
+   "sha256": "802134bd5087a97e59849267ad06274b7b3488e50fb70dadcad54c1c31e8ec45"
+  },
+  "districts/13.geojson": {
+   "bytes": 12107,
+   "sha256": "0a9a18340b1a229ebcfa241badf4e538ec02b624161d0f780f8a21fc3d414f98"
+  },
+  "districts/14.geojson": {
+   "bytes": 50510,
+   "sha256": "50d71958a439d60011623d31cc46ab0a49a68ac4d7317f62300cb3cb4e4d9873"
+  },
+  "districts/15.geojson": {
+   "bytes": 26226,
+   "sha256": "8a45064f74edd122b0c84e82a0c6073b0615d80faa20adf01f19e7d187a0172d"
+  },
+  "districts/16.geojson": {
+   "bytes": 78843,
+   "sha256": "6d77fc2fff194d72ed99e9e3a17dcb327c49ad64a77c3e6354e2b95a8db431b9"
+  },
+  "districts/17.geojson": {
+   "bytes": 20460,
+   "sha256": "f1de7e071d0a93d4cafd1112a3943b8499ee89b0cce32dfd81caa8d75557eb31"
+  },
+  "districts/18.geojson": {
+   "bytes": 40330,
+   "sha256": "0c060b71c9758f5db60c8596495aa7bbc29c551afcee1c84b3fedb4f2d19b9d2"
+  },
+  "districts/19.geojson": {
+   "bytes": 62093,
+   "sha256": "4567d32a652e601b8b777efd3686f47ff7811b850dfd12bad2ffa233deb05e99"
+  },
+  "districts/20.geojson": {
+   "bytes": 73750,
+   "sha256": "acac9cf7e5c81246de601a2fa150f8bdeb9548478f81cac37ef6e44141436f38"
+  },
+  "districts/21.geojson": {
+   "bytes": 60011,
+   "sha256": "b1ac55c5863f9a5f2c99c753fecafc5eaf3f0aa9d675d9caf342109295738f4a"
+  },
+  "districts/22.geojson": {
+   "bytes": 92440,
+   "sha256": "0e9003e354354f62c07cf67d6d32ee750ef0ff6ae84eef58964932cddb00de76"
+  },
+  "districts/23.geojson": {
+   "bytes": 63710,
+   "sha256": "012b848fe9a04c7dd059599ec4d6a9ae19fabbb14543e86c667a0614606a8bae"
+  },
+  "districts/24.geojson": {
+   "bytes": 66188,
+   "sha256": "d1138575d185d95c7ace2c34916b08d1535127c65d5af15842015affc342484b"
+  },
+  "districts/25.geojson": {
+   "bytes": 63008,
+   "sha256": "d0138ded1f057189c40e24d6aef00752ba7cb63b9f6ad03cd6cfe3c4448dd827"
+  },
+  "districts/26.geojson": {
+   "bytes": 26321,
+   "sha256": "094d96404b837eb569c9b71f4954b1b14af53e495b6c19c8ed381fea79d18123"
+  },
+  "districts/27.geojson": {
+   "bytes": 84756,
+   "sha256": "de9f321e06977ea68446342591400dce52579cbcf94c0c224bfdb3f72e32da22"
+  },
+  "districts/30.geojson": {
+   "bytes": 227191,
+   "sha256": "85f91a4e37b86c64e390bddcb7e2715963b325bd305fbcf94c6a1acf5897548e"
+  },
+  "districts/31.geojson": {
+   "bytes": 132992,
+   "sha256": "f8ceb2e62d7c213502838fa8cdaf623e95559464d43bd8cc44fb45f8b9c4ad66"
+  },
+  "districts/32.geojson": {
+   "bytes": 112521,
+   "sha256": "2be90ba29aab600712428e8a1dec009bf25971c4617756ee6d7b70b929e4acfa"
+  },
+  "districts/33.geojson": {
+   "bytes": 114679,
+   "sha256": "a1c1c5f96693e49ab251eaf98414d74acf7843a42afc106a7d3422a69a8c909b"
+  },
+  "districts/34.geojson": {
+   "bytes": 187582,
+   "sha256": "73ccb45c6426cec6a49b12f65e912664cf1bb8742a58c243bc2ccbc4a10f4c28"
+  },
+  "districts/35.geojson": {
+   "bytes": 64035,
+   "sha256": "0b6e8c365ba8dd10765b8409b4c0c32455e801744e7275898592bf2f736761d6"
+  },
+  "districts/36.geojson": {
+   "bytes": 146468,
+   "sha256": "54589ea477c666e928acb54571bf14d384fd760d8164fd26bdfecaaf716d76ab"
+  },
+  "districts/37.geojson": {
+   "bytes": 48312,
+   "sha256": "0a616d7f77e15b8298c7cef8daab9293a6a8cc611e604fd8c33670471eb328cd"
+  },
+  "districts/38.geojson": {
+   "bytes": 65767,
+   "sha256": "7570afe15e7dd41479b85e4e7e8701dd51b63bdfc36a7c0d7c04e1ec0a4d91d5"
+  },
+  "districts/39.geojson": {
+   "bytes": 49178,
+   "sha256": "ca9bde72a86550f0668877853f517bec60bdf73caa800a062009053e3c6bd106"
+  },
+  "districts/40.geojson": {
+   "bytes": 163291,
+   "sha256": "691f9b78ec2ae4f74bcf5c73dbe799467cb406b092a973c5b9781bf61a253542"
+  },
+  "districts/41.geojson": {
+   "bytes": 151021,
+   "sha256": "6e2cf35462079dde3eb4c37f3485b19d1cdc7d7518df63572f41f680670d8449"
+  },
+  "districts/42.geojson": {
+   "bytes": 115721,
+   "sha256": "48d50910d1d8cc26103c2af712370c7e99473e5850fec258bd010c00fc120ffc"
+  },
+  "districts/43.geojson": {
+   "bytes": 58967,
+   "sha256": "6aabdf9e38756ccc84765e49c4757e5400d39f1359a630dfd0307dbd1a7d21fa"
+  },
+  "districts/44.geojson": {
+   "bytes": 85213,
+   "sha256": "b34d3786b4767fa14b7230ee42adc8f13b56326e10f5d6c6d8852562fbe234b1"
+  },
+  "districts/45.geojson": {
+   "bytes": 118611,
+   "sha256": "8d3811b2124ac82de0068d8ce22ba9178c29440af9d39e899e3caf7aa4abf4bf"
+  },
+  "districts/46.geojson": {
+   "bytes": 103074,
+   "sha256": "03e8f0143c67d78454297374338a62f08843bc4b1e410e887858c7023776cf5c"
+  },
+  "districts/47.geojson": {
+   "bytes": 136793,
+   "sha256": "36addf3389d75699dc927b08d38c22e06b464e07250eb9010b5621a48f1bb64e"
+  },
+  "districts/48.geojson": {
+   "bytes": 89022,
+   "sha256": "0bb77636dc101c77daa82edb25dfb95d185df04742aad378bd432adb8bbcbe64"
+  },
+  "districts/49.geojson": {
+   "bytes": 51675,
+   "sha256": "58c6ed47423cd32553c6d98896f7452fc7726f1ba84b7af99a999d912fac6b5a"
+  },
+  "districts/50.geojson": {
+   "bytes": 230272,
+   "sha256": "61fd59a27ff0a9b8048dce1d454b36226629cc1a8169bff14375c98541cbc4f1"
+  },
+  "districts/51.geojson": {
+   "bytes": 54389,
+   "sha256": "3dc4fa22a360ab4c00eaf46dfe8df3fef5cb641ade9bf698d1cd82c532c1c81c"
+  },
+  "districts/52.geojson": {
+   "bytes": 115198,
+   "sha256": "9ee98d6e67899969652dd3e3ce307edac4e66c5af2db3377509442b40938937f"
+  },
+  "districts/53.geojson": {
+   "bytes": 85856,
+   "sha256": "e4f009a6437b5dad5689884567d99481fc1b3fc9c2b741ba19d6990103479228"
+  },
+  "districts/54.geojson": {
+   "bytes": 76224,
+   "sha256": "e279e61059d72c64f8a5b3b2a6c99a7b54f8cdc9b848b56a76a9b6a801e918e6"
+  },
+  "districts/55.geojson": {
+   "bytes": 140096,
+   "sha256": "e25299c5a888278a932b515bc7b9a2a0bb518b06b188e3e96fe996aefb485335"
+  },
+  "districts/56.geojson": {
+   "bytes": 74610,
+   "sha256": "dfff9677e43cc4cd3f1f979d52b4df07f323776a32af6ac01320fab3c7f18a22"
+  },
+  "districts/57.geojson": {
+   "bytes": 149987,
+   "sha256": "521f410b2eec26c8d40be4438451fcd531498238c3c08a6bd45805f2c201377c"
+  },
+  "districts/58.geojson": {
+   "bytes": 100038,
+   "sha256": "ece205f80fb4e2b59a6701a56816632d19b21cf5190a9c77bce20198fe198fa6"
+  },
+  "districts/60.geojson": {
+   "bytes": 108143,
+   "sha256": "66fb8440cf5be56244044b41821ff8933fe8a63993343a83e4f94633fbb18ec2"
+  },
+  "districts/61.geojson": {
+   "bytes": 70411,
+   "sha256": "c81128a71acab42581f2d910c1ce8e885e78260253bda7eefcd75f496ac01a22"
+  },
+  "districts/62.geojson": {
+   "bytes": 93559,
+   "sha256": "ce1ec7156a99324211c178ddec033fa8be1d4d23127e5f4b6a9642ef9b4fd10a"
+  },
+  "districts/63.geojson": {
+   "bytes": 137485,
+   "sha256": "805ba38af5b62e9f172f285a0afcc1a62f058782a9e257622baad47053bf2fe2"
+  },
+  "districts/64.geojson": {
+   "bytes": 72377,
+   "sha256": "ed9be4674ee6ecc839e3f0f498d62ad8039db9b0ebde136415458693f5153f8e"
+  },
+  "districts/65.geojson": {
+   "bytes": 98291,
+   "sha256": "9404137071702e21a1d5f34e3d129d4e97bdf2e4179a25e17943d5cb26c2020b"
+  },
+  "districts/66.geojson": {
+   "bytes": 72981,
+   "sha256": "a86f2f0e6aab4293ac9b54f6f394d46ad4be28af5479e15f28af0ca5bb8d17de"
+  },
+  "districts/67.geojson": {
+   "bytes": 132895,
+   "sha256": "1ad61cfbc4582d1ce15e38b7f387ccc4c5b5812dbd7bb53ef66cdb897da8e690"
+  },
+  "districts/70.geojson": {
+   "bytes": 71785,
+   "sha256": "f74433b3f1d720566b6b228ebf918bfe3e1cd5b8e28b7da5b14740f4c863dc96"
+  },
+  "districts/71.geojson": {
+   "bytes": 146758,
+   "sha256": "bdd67d99ce291dfb14c153c623da02e640ada609547fbe5b561f4c8ac1b66bcc"
+  },
+  "districts/72.geojson": {
+   "bytes": 77789,
+   "sha256": "63b32b599ee011759de4a00360245bda21a65696d83082b2c50cc9b21f32d02c"
+  },
+  "districts/73.geojson": {
+   "bytes": 34076,
+   "sha256": "d92bffda11731587d40b4091ad483658c8b3af94674c137ff50956924a372f11"
+  },
+  "districts/74.geojson": {
+   "bytes": 15547,
+   "sha256": "ede85a2c8ded9b8d57c6717ddab651abd581c710359dbe5c6846d981c6d5832d"
+  },
+  "districts/75.geojson": {
+   "bytes": 10170,
+   "sha256": "b731a23305939ebb7948e055490fe18600dc7ba9d830e247c0c45cfb65c42e2b"
+  },
+  "districts/76.geojson": {
+   "bytes": 69966,
+   "sha256": "7ce41860a9dcd35d3e26639fae65ffd1e077213240e773e874278112c45f0097"
+  },
+  "districts/77.geojson": {
+   "bytes": 75151,
+   "sha256": "b564e58bb10fda21db0ec4c1641ed36f6f1902a5f224219341bd4685f79b0bcb"
+  },
+  "districts/80.geojson": {
+   "bytes": 143176,
+   "sha256": "108be840378fcf47fc8be285281ec782fb90425672c590ac68842294fe269952"
+  },
+  "districts/81.geojson": {
+   "bytes": 70348,
+   "sha256": "3e79cd7da28298dc35656be9986a14f14508229e615c41fded1d2e8d3a30b533"
+  },
+  "districts/82.geojson": {
+   "bytes": 68503,
+   "sha256": "97b0c49962904a272f7d7dbea07e8a8764ada6a2bd77b0944b6a65d2928f9c1e"
+  },
+  "districts/83.geojson": {
+   "bytes": 20533,
+   "sha256": "5e252980e18e50a456dfa8ecb5eddce895892c9c7ba237d5b7d6ca697aca8618"
+  },
+  "districts/84.geojson": {
+   "bytes": 159858,
+   "sha256": "95ad0398f779fbe8017af47b0cd85a7ec30298138f79d713e024efde00ba916e"
+  },
+  "districts/85.geojson": {
+   "bytes": 48661,
+   "sha256": "363a8d220587fb9c5dca59db9aeaa552baad3e8c1c327a251cdc5c688719bee2"
+  },
+  "districts/86.geojson": {
+   "bytes": 72261,
+   "sha256": "b03eeac860cb083af3820b57a7f80b1272aeb5de0a462ea304f4d867a31e4cb2"
+  },
+  "districts/90.geojson": {
+   "bytes": 91154,
+   "sha256": "9d6d1438d2944082e91bee9a9d072174a1746098ee2927d568971f75ab84e5c3"
+  },
+  "districts/91.geojson": {
+   "bytes": 60537,
+   "sha256": "e01dd4d7c4816e61580fb1d1832015df2353c2baec172ea9700bc4679ee18509"
+  },
+  "districts/92.geojson": {
+   "bytes": 73696,
+   "sha256": "e29f99e31c1309251d3016ffb5cae7a02699907e411058e787188d56eef680e8"
+  },
+  "districts/93.geojson": {
+   "bytes": 52787,
+   "sha256": "4e49e6e5e154bc9d0d88abc4fbd8ebce08d3b2d6a50ac9feec897a9a1d8aebd4"
+  },
+  "districts/94.geojson": {
+   "bytes": 37239,
+   "sha256": "95e356af7883ef42e8a9c7d3af1aa356e3dc065d4b75710670d8d95c9e0f012f"
+  },
+  "districts/95.geojson": {
+   "bytes": 53053,
+   "sha256": "b5de7c1a5873599c793591d29375b28f31b41fb7df1fb0032c2a26fbd495b0de"
+  },
+  "districts/96.geojson": {
+   "bytes": 59354,
+   "sha256": "f1b5ea39dd8625e6078bb92f83bb1bf01d434a5b683e9ec35fa953fea8a33af6"
+  },
+  "province-index.json": {
+   "bytes": 29486,
+   "sha256": "b3898312c3680846e1fea0e3fe693d698a094e8a831bab8fde25b71db71b2ce1"
+  }
+ }
+}

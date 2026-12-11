@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Project 77 — ประเทศไทย 77 จังหวัด</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <strong>PROJECT 77</strong>
+  <span class="ver">Thailand Foundation v0.2</span>
+  <button id="mapBtn" type="button" aria-pressed="true">แผนที่</button>
+  <button id="exploreBtn" type="button" aria-pressed="false">สำรวจ</button>
+</header>
+
+<div class="layout">
+  <section class="panel-top" aria-label="ค้นหาและพื้นที่ที่เลือก">
+    <label for="q">ค้นหาจังหวัด (ไทย / English)</label>
+    <div class="combo">
+      <input id="q" type="search" role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list" aria-describedby="searchMsg" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="เช่น เพชรบูรณ์ หรือ Phetchabun" disabled>
+      <ul id="results" role="listbox" aria-label="ผลการค้นหา" hidden></ul>
+    </div>
+    <div id="searchMsg" class="sr" role="status"></div>
+    <div class="selbar">
+      <span id="selText">ภาพรวมทั้งประเทศ</span>
+      <button id="resetBtn" type="button">ดูทั้งประเทศ</button>
+    </div>
+  </section>
+
+  <main class="stage">
+    <div id="map" role="region" aria-label="แผนที่ประเทศไทย"></div>
+    <section id="explore" hidden aria-label="สำรวจรายการพื้นที่">
+      <h2 id="exploreTitle" tabindex="-1"></h2>
+      <div id="exploreBody"></div>
+    </section>
+  </main>
+
+  <section class="panel-rest" aria-label="ตัวเลือกและสถานะ">
+    <label for="provSel">จังหวัด</label>
+    <select id="provSel" disabled><option value="">ทั้งประเทศ (ยังไม่เลือกจังหวัด)</option></select>
+    <label for="distSel" id="distLabel">อำเภอ</label>
+    <select id="distSel" disabled><option value="">เลือกจังหวัดก่อน</option></select>
+
+    <fieldset class="od">
+      <legend>ต้นทาง / ปลายทาง (ระดับจังหวัด)</legend>
+      <p class="msg info" id="odNote">เลือกได้เฉพาะระดับจังหวัด <strong>ยังไม่มีการคำนวณเส้นทาง</strong> และยังไม่ใช้ GPS</p>
+      <label for="originSel">ต้นทาง</label>
+      <select id="originSel" disabled><option value="">ยังไม่ได้เลือก</option></select>
+      <label for="destSel">ปลายทาง</label>
+      <select id="destSel" disabled><option value="">ยังไม่ได้เลือก</option></select>
+      <div class="row">
+        <button id="setOrigin" type="button" disabled>ตั้งจังหวัดที่เลือกเป็นต้นทาง</button>
+        <button id="setDest" type="button" disabled>ตั้งจังหวัดที่เลือกเป็นปลายทาง</button>
+        <button id="swapOd" type="button" disabled>สลับต้นทาง/ปลายทาง</button>
+        <button id="clearOd" type="button" disabled>ล้างต้นทาง/ปลายทาง</button>
+      </div>
+      <p id="odSummary" class="msg info" role="status">ต้นทาง: — • ปลายทาง: —</p>
+    </fieldset>
+
+    <label class="chk"><input id="showProvLabels" type="checkbox"> แสดงชื่อจังหวัดทุกระดับซูม (ค่าเริ่มต้น: แสดงเมื่อซูมเข้า)</label>
+
+    <div id="statusBoundary" class="msg info" role="status">ขอบเขต: กำลังโหลดข้อมูลจังหวัด…</div>
+    <div id="statusTiles" class="msg info" role="status">แผนที่พื้นฐาน: กำลังโหลด…</div>
+    <button id="retryBoundary" type="button" hidden>ลองโหลดข้อมูลขอบเขตใหม่</button>
+    <button id="retryTiles" type="button" hidden>ลองโหลดแผนที่พื้นฐานใหม่</button>
+    <div id="announce" class="sr" role="status" aria-live="polite"></div>
+  </section>
+</div>
+
+<footer>
+ขอบเขตจังหวัดและอำเภอ: <a href="https://github.com/GeoThai/boundaries">GeoThai</a> v2026.12.7, from OCHA COD-AB and the Royal Thai Survey Department (2022), <a href="https://creativecommons.org/licenses/by/3.0/igo/">CC BY 3.0 IGO</a> — แก้ไขโดย GeoThai: เปลี่ยนรหัสเป็นรหัส DOPA, ลดความละเอียดของเส้นเหลือ 5%, รวมรูปร่างอำเภอและจังหวัดจากชั้นตำบล; แก้ไขโดย Project 77: แยกไฟล์ตามจังหวัดและบีบอัดรูปแบบ JSON เท่านั้น (ไม่แก้รูปร่างหรือคุณสมบัติ).
+รหัสและชื่อ: <a href="https://github.com/GeoThai/data">GeoThai/data</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+แผนที่พื้นฐาน: &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.
+ขอบเขตถูกลดความละเอียดเพื่อแสดงผล ไม่ใช่ข้อมูลรังวัดหรือขอบเขตทางกฎหมาย ไม่ใช่ข้อมูลนำทางหรือรับรองความปลอดภัย
+</footer>
+<noscript><p class="msg error">ต้องเปิดใช้งาน JavaScript เพื่อแสดงแผนที่</p></noscript>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="js/app.js"></script>
+</body>
+</html>

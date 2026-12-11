@@ -1,0 +1,25 @@
+GeoThai boundaries
+
+The boundary lines come from the OCHA COD-AB dataset for Thailand, on the Humanitarian
+Data Exchange, <https://data.humdata.org/dataset/cod-ab-tha>.
+
+- Drawn by: Royal Thai Survey Department (กรมแผนที่ทหาร), acquired by ICRC and made
+  available by OCHA Field Information Services Section
+- License: Creative Commons Attribution 3.0 IGO (LICENSE)
+- Changes by GeoThai: renamed the p-codes `TH…` to DOPA codes, linked 3 old-code shapes to
+  their current subdistricts, simplified the lines to 5% of the points, and dissolved the
+  district and province shapes out of the subdistrict layer
+
+The subdistrict, district and province codes and names come from GeoThai/data, licensed
+under CC BY 4.0: <https://github.com/GeoThai/data>
+
+--- Project 77 additions (Milestone 02) ---
+Changes by Project 77: the GeoThai province and district features are copied without edits to
+geometry or properties. Project 77 only (1) splits districts.geojson into one file per province
+(data/districts/{province_code}.geojson), (2) writes compact JSON, (3) adds province-index.json and
+manifest.json (bounding boxes, hashes, counts). Sources: GeoThai/boundaries tag v2026.12.7
+(commit ee8004c272f8586ebb95bd9c4eceaab56038c628); GeoThai/data commit
+4c8338d7502aa25e160c705491a4ce6a87ef5b36 (datapackage version 2026.12.7).
+Basemap tiles: (c) OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+Map library: Leaflet 1.9.4 (BSD-2-Clause), https://leafletjs.com
+This file is not a legal review.

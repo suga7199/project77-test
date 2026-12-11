@@ -1,0 +1,572 @@
+[
+ {
+  "name": "[desktop 1440x900] initial: 77 province layers drawn, national view, nothing selected",
+  "status": "PASS",
+  "detail": "ขอบเขต: โหลดขอบเขต 77 จังหวัดแล้ว (ข้อมูลในโปรเจกต์)"
+ },
+ {
+  "name": "[desktop 1440x900] initial view contains all of Thailand and fills >=60% of width or height",
+  "status": "PASS",
+  "detail": "{'contains': True, 'fillW': 0.3613207547169811, 'fillH': 0.8381294964028777}"
+ },
+ {
+  "name": "[desktop 1440x900] no district file requested on initial load",
+  "status": "PASS",
+  "detail": "['index.html', 'css/style.css', 'js/app.js', 'data/province-index.json', 'data/provinces.geojson']"
+ },
+ {
+  "name": "[desktop 1440x900] no national labels at national zoom (default)",
+  "status": "PASS",
+  "detail": "0"
+ },
+ {
+  "name": "[desktop 1440x900] OSM attribution visible",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[desktop 1440x900] base tiles status separate from boundary status (stub tiles load)",
+  "status": "PASS",
+  "detail": "แผนที่พื้นฐาน: โหลดแล้ว (24 ภาพ)"
+ },
+ {
+  "name": "[desktop 1440x900] map click selects Phetchabun; exactly 11 districts 6701-6711 with M01 names",
+  "status": "PASS",
+  "detail": "['6701', '6702', '6703', '6704', '6705', '6706', '6707', '6708', '6709', '6710', '6711']"
+ },
+ {
+  "name": "[desktop 1440x900] M01 regression: district select -> selected + popup shows name + fits",
+  "status": "PASS",
+  "detail": "หล่มสัก"
+ },
+ {
+  "name": "[desktop 1440x900] M01 regression: choosing all districts closes popup and clears selection",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[desktop 1440x900] clicking a district polygon selects it",
+  "status": "PASS",
+  "detail": "6705"
+ },
+ {
+  "name": "[desktop 1440x900] switching province clears stale selection, popup and layers; Bangkok = 50 เขต",
+  "status": "PASS",
+  "detail": "50 เขต"
+ },
+ {
+  "name": "[desktop 1440x900] Bangkok status uses เขต wording",
+  "status": "PASS",
+  "detail": "ขอบเขต: โหลดขอบเขตครบ 50 เขต ของกรุงเทพมหานคร"
+ },
+ {
+  "name": "[desktop 1440x900] northern (50) and southern (90) provinces load their own districts",
+  "status": "PASS",
+  "detail": "{'50': (25, 25, 'เชียงใหม่ (25 อำเภอ)'), '90': (16, 16, 'สงขลา (16 อำเภอ)')}"
+ },
+ {
+  "name": "[desktop 1440x900] reset returns to national view (nothing selected, zoom == initial)",
+  "status": "PASS",
+  "detail": "(6, 6)"
+ },
+ {
+  "name": "[desktop 1440x900] search Thai partial 'เพชร' lists เพชรบูรณ์ and เพชรบุรี",
+  "status": "PASS",
+  "detail": "['เพชรบุรี · Phetchaburiจังหวัด', 'เพชรบูรณ์ · Phetchabunจังหวัด', 'กำแพงเพชร · Kamphaeng Phetจังหวัด']"
+ },
+ {
+  "name": "[desktop 1440x900] search English 'phetchabun' (GeoThai/DOPA English names)",
+  "status": "PASS",
+  "detail": "['เพชรบูรณ์ · Phetchabunจังหวัด']"
+ },
+ {
+  "name": "[desktop 1440x900] search 'กรุงเทพ' finds Bangkok",
+  "status": "PASS",
+  "detail": "['กรุงเทพมหานคร · Bangkokจังหวัด']"
+ },
+ {
+  "name": "[desktop 1440x900] search no result shows message, no list",
+  "status": "PASS",
+  "detail": "ไม่พบ “zzzzqq” — ลองพิมพ์ชื่อบางส่วน หรือชื่อภาษาอังกฤษ"
+ },
+ {
+  "name": "[desktop 1440x900] search keyboard only (type, ArrowDown, Enter) selects ขอนแก่น",
+  "status": "PASS",
+  "detail": "40"
+ },
+ {
+  "name": "[desktop 1440x900] search also finds districts of the selected province",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[desktop 1440x900] Escape closes result list",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[desktop 1440x900] Explore lists 77 provinces when nothing selected; map hidden",
+  "status": "PASS",
+  "detail": "77"
+ },
+ {
+  "name": "[desktop 1440x900] Explore: choosing province shows its 11 districts",
+  "status": "PASS",
+  "detail": "11"
+ },
+ {
+  "name": "[desktop 1440x900] Explore: choosing district switches to map with same selection",
+  "status": "PASS",
+  "detail": "{'selProv': '67', 'selDist': '6702', 'origin': None, 'dest': None, 'distState': 'ready', 'distCount': 11, 'view': 'map', 'zoom': 11, 'labels': 3, 'tiles': {'ok': 20, 'bad': 0, 'loading': False}, 'provLayers': 77, 'token': 8}"
+ },
+ {
+  "name": "[desktop 1440x900] Map/Explore consistency: dropdown shows same district",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[desktop 1440x900] O/D default unset and 'no route calculation' stated",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[desktop 1440x900] O/D Bangkok(10) -> Phetchabun(67)",
+  "status": "PASS",
+  "detail": "ต้นทาง: กรุงเทพมหานคร • ปลายทาง: เพชรบูรณ์ — ยังไม่มีการคำนวณเส้นทาง"
+ },
+ {
+  "name": "[desktop 1440x900] O/D reverse via swap",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[desktop 1440x900] O/D independent of exploration (selecting Chiang Mai keeps O/D)",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[desktop 1440x900] O/D set destination from selected province (other pair 67 -> 50)",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[desktop 1440x900] reset exploration does not clear O/D",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[desktop 1440x900] O/D clear",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[desktop 1440x900] Chiang Mai labels at zoom 8: no overlapping labels",
+  "status": "PASS",
+  "detail": "25 labels, overlaps=[]"
+ },
+ {
+  "name": "[desktop 1440x900] Chiang Mai labels at zoom 9: no overlapping labels",
+  "status": "PASS",
+  "detail": "28 labels, overlaps=[]"
+ },
+ {
+  "name": "[desktop 1440x900] Chiang Mai labels at zoom 10: no overlapping labels",
+  "status": "PASS",
+  "detail": "16 labels, overlaps=[]"
+ },
+ {
+  "name": "[desktop 1440x900] Chiang Mai labels at zoom 11: no overlapping labels",
+  "status": "PASS",
+  "detail": "9 labels, overlaps=[]"
+ },
+ {
+  "name": "[desktop 1440x900] province labels at zoom 7 do not overlap",
+  "status": "PASS",
+  "detail": "35 labels []"
+ },
+ {
+  "name": "[desktop 1440x900] national labels toggle on at national zoom: shown and non-overlapping",
+  "status": "PASS",
+  "detail": "36 labels, overlaps=0"
+ },
+ {
+  "name": "[desktop 1440x900] selected district name always visible as label and in selection bar",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[desktop 1440x900] no horizontal overflow",
+  "status": "PASS",
+  "detail": "[1440, 1440]"
+ },
+ {
+  "name": "[desktop 1440x900] all visible controls >=44px (excl. attribution links)",
+  "status": "PASS",
+  "detail": "[]"
+ },
+ {
+  "name": "[desktop 1440x900] pan (mouse drag 134 px) moves the map >=100 px",
+  "status": "PASS",
+  "detail": "moved 165px"
+ },
+ {
+  "name": "[desktop 1440x900] zoom-in button increases zoom",
+  "status": "PASS",
+  "detail": "(11, 12)"
+ },
+ {
+  "name": "[desktop 1440x900] no uncaught page errors",
+  "status": "PASS",
+  "detail": "[]"
+ },
+ {
+  "name": "[mobile 390x844 touch] initial: 77 province layers drawn, national view, nothing selected",
+  "status": "PASS",
+  "detail": "ขอบเขต: โหลดขอบเขต 77 จังหวัดแล้ว (ข้อมูลในโปรเจกต์)"
+ },
+ {
+  "name": "[mobile 390x844 touch] initial view contains all of Thailand and fills >=60% of width or height",
+  "status": "PASS",
+  "detail": "{'contains': True, 'fillW': 0.4897435897435897, 'fillH': 0.7122448979591837}"
+ },
+ {
+  "name": "[mobile 390x844 touch] no district file requested on initial load",
+  "status": "PASS",
+  "detail": "['index.html', 'css/style.css', 'js/app.js', 'data/province-index.json', 'data/provinces.geojson']"
+ },
+ {
+  "name": "[mobile 390x844 touch] no national labels at national zoom (default)",
+  "status": "PASS",
+  "detail": "0"
+ },
+ {
+  "name": "[mobile 390x844 touch] OSM attribution visible",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[mobile 390x844 touch] base tiles status separate from boundary status (stub tiles load)",
+  "status": "PASS",
+  "detail": "แผนที่พื้นฐาน: โหลดแล้ว (6 ภาพ)"
+ },
+ {
+  "name": "[mobile 390x844 touch] map click selects Phetchabun; exactly 11 districts 6701-6711 with M01 names",
+  "status": "PASS",
+  "detail": "['6701', '6702', '6703', '6704', '6705', '6706', '6707', '6708', '6709', '6710', '6711']"
+ },
+ {
+  "name": "[mobile 390x844 touch] M01 regression: district select -> selected + popup shows name + fits",
+  "status": "PASS",
+  "detail": "หล่มสัก"
+ },
+ {
+  "name": "[mobile 390x844 touch] M01 regression: choosing all districts closes popup and clears selection",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[mobile 390x844 touch] clicking a district polygon selects it",
+  "status": "PASS",
+  "detail": "6705"
+ },
+ {
+  "name": "[mobile 390x844 touch] switching province clears stale selection, popup and layers; Bangkok = 50 เขต",
+  "status": "PASS",
+  "detail": "50 เขต"
+ },
+ {
+  "name": "[mobile 390x844 touch] Bangkok status uses เขต wording",
+  "status": "PASS",
+  "detail": "ขอบเขต: โหลดขอบเขตครบ 50 เขต ของกรุงเทพมหานคร"
+ },
+ {
+  "name": "[mobile 390x844 touch] northern (50) and southern (90) provinces load their own districts",
+  "status": "PASS",
+  "detail": "{'50': (25, 25, 'เชียงใหม่ (25 อำเภอ)'), '90': (16, 16, 'สงขลา (16 อำเภอ)')}"
+ },
+ {
+  "name": "[mobile 390x844 touch] reset returns to national view (nothing selected, zoom == initial)",
+  "status": "PASS",
+  "detail": "(5, 5)"
+ },
+ {
+  "name": "[mobile 390x844 touch] search Thai partial 'เพชร' lists เพชรบูรณ์ and เพชรบุรี",
+  "status": "PASS",
+  "detail": "['เพชรบุรี · Phetchaburiจังหวัด', 'เพชรบูรณ์ · Phetchabunจังหวัด', 'กำแพงเพชร · Kamphaeng Phetจังหวัด']"
+ },
+ {
+  "name": "[mobile 390x844 touch] search English 'phetchabun' (GeoThai/DOPA English names)",
+  "status": "PASS",
+  "detail": "['เพชรบูรณ์ · Phetchabunจังหวัด']"
+ },
+ {
+  "name": "[mobile 390x844 touch] search 'กรุงเทพ' finds Bangkok",
+  "status": "PASS",
+  "detail": "['กรุงเทพมหานคร · Bangkokจังหวัด']"
+ },
+ {
+  "name": "[mobile 390x844 touch] search no result shows message, no list",
+  "status": "PASS",
+  "detail": "ไม่พบ “zzzzqq” — ลองพิมพ์ชื่อบางส่วน หรือชื่อภาษาอังกฤษ"
+ },
+ {
+  "name": "[mobile 390x844 touch] search keyboard only (type, ArrowDown, Enter) selects ขอนแก่น",
+  "status": "PASS",
+  "detail": "40"
+ },
+ {
+  "name": "[mobile 390x844 touch] search also finds districts of the selected province",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[mobile 390x844 touch] Escape closes result list",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[mobile 390x844 touch] Explore lists 77 provinces when nothing selected; map hidden",
+  "status": "PASS",
+  "detail": "77"
+ },
+ {
+  "name": "[mobile 390x844 touch] Explore: choosing province shows its 11 districts",
+  "status": "PASS",
+  "detail": "11"
+ },
+ {
+  "name": "[mobile 390x844 touch] Explore: choosing district switches to map with same selection",
+  "status": "PASS",
+  "detail": "{'selProv': '67', 'selDist': '6702', 'origin': None, 'dest': None, 'distState': 'ready', 'distCount': 11, 'view': 'map', 'zoom': 10, 'labels': 2, 'tiles': {'ok': 9, 'bad': 0, 'loading': False}, 'provLayers': 77, 'token': 8}"
+ },
+ {
+  "name": "[mobile 390x844 touch] Map/Explore consistency: dropdown shows same district",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[mobile 390x844 touch] O/D default unset and 'no route calculation' stated",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[mobile 390x844 touch] O/D Bangkok(10) -> Phetchabun(67)",
+  "status": "PASS",
+  "detail": "ต้นทาง: กรุงเทพมหานคร • ปลายทาง: เพชรบูรณ์ — ยังไม่มีการคำนวณเส้นทาง"
+ },
+ {
+  "name": "[mobile 390x844 touch] O/D reverse via swap",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[mobile 390x844 touch] O/D independent of exploration (selecting Chiang Mai keeps O/D)",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[mobile 390x844 touch] O/D set destination from selected province (other pair 67 -> 50)",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[mobile 390x844 touch] reset exploration does not clear O/D",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[mobile 390x844 touch] O/D clear",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[mobile 390x844 touch] Chiang Mai labels at zoom 8: no overlapping labels",
+  "status": "PASS",
+  "detail": "17 labels, overlaps=[]"
+ },
+ {
+  "name": "[mobile 390x844 touch] Chiang Mai labels at zoom 9: no overlapping labels",
+  "status": "PASS",
+  "detail": "14 labels, overlaps=[]"
+ },
+ {
+  "name": "[mobile 390x844 touch] Chiang Mai labels at zoom 10: no overlapping labels",
+  "status": "PASS",
+  "detail": "8 labels, overlaps=[]"
+ },
+ {
+  "name": "[mobile 390x844 touch] Chiang Mai labels at zoom 11: no overlapping labels",
+  "status": "PASS",
+  "detail": "3 labels, overlaps=[]"
+ },
+ {
+  "name": "[mobile 390x844 touch] province labels at zoom 7 do not overlap",
+  "status": "PASS",
+  "detail": "12 labels []"
+ },
+ {
+  "name": "[mobile 390x844 touch] national labels toggle on at national zoom: shown and non-overlapping",
+  "status": "PASS",
+  "detail": "20 labels, overlaps=0"
+ },
+ {
+  "name": "[mobile 390x844 touch] selected district name always visible as label and in selection bar",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[mobile 390x844 touch] no horizontal overflow",
+  "status": "PASS",
+  "detail": "[390, 390]"
+ },
+ {
+  "name": "[mobile 390x844 touch] all visible controls >=44px (excl. attribution links)",
+  "status": "PASS",
+  "detail": "[]"
+ },
+ {
+  "name": "[mobile 390x844 touch] pan (one-finger drag, 70 px gesture, CDP touch emulation) moves the map >=40 px",
+  "status": "PASS",
+  "detail": "moved 70px"
+ },
+ {
+  "name": "[mobile 390x844 touch] pinch zoom in (CDP two-finger touch, emulated)",
+  "status": "PASS",
+  "detail": "(10, 12)"
+ },
+ {
+  "name": "[mobile 390x844 touch] zoom-in button increases zoom",
+  "status": "PASS",
+  "detail": "(12, 13)"
+ },
+ {
+  "name": "[mobile 390x844 touch] no uncaught page errors",
+  "status": "PASS",
+  "detail": "[]"
+ },
+ {
+  "name": "[desktop] rapid switch Bangkok->Phetchabun: only Phetchabun rendered, late Bangkok response discarded",
+  "status": "PASS",
+  "detail": "('67', 11, 'ขอบเขต: โหลดขอบเขตครบ 11 อำเภอ ของเพชรบูรณ์')"
+ },
+ {
+  "name": "[desktop] rapid triple switch ends on last choice with only its districts",
+  "status": "PASS",
+  "detail": "('90', 16)"
+ },
+ {
+  "name": "[desktop] district data failure mode '404': clear error, retry offered, no districts drawn, no fallback",
+  "status": "PASS",
+  "detail": "ขอบเขต: ไม่มีข้อมูลอำเภอของเพชรบูรณ์ (ไฟล์ไม่พบ) — ไม่แสดงข้อมูลแทน"
+ },
+ {
+  "name": "[desktop] district data failure mode 'abort': clear error, retry offered, no districts drawn, no fallback",
+  "status": "PASS",
+  "detail": "ขอบเขต: โหลดข้อมูลอำเภอไม่สำเร็จ: เชื่อมต่อไม่ได้ (data/districts/67.geojson)"
+ },
+ {
+  "name": "[desktop] district data failure mode 'trunc': clear error, retry offered, no districts drawn, no fallback",
+  "status": "PASS",
+  "detail": "ขอบเขต: โหลดข้อมูลอำเภอไม่สำเร็จ: ไฟล์ข้อมูลไม่ตรงกับค่าแฮชในดัชนี (ข้อมูลอาจเสียหายหรือไม่ตรงเวอร์ชัน)"
+ },
+ {
+  "name": "[desktop] district data failure mode 'same_len': clear error, retry offered, no districts drawn, no fallback",
+  "status": "PASS",
+  "detail": "ขอบเขต: โหลดข้อมูลอำเภอไม่สำเร็จ: ไฟล์ข้อมูลไม่ตรงกับค่าแฮชในดัชนี (ข้อมูลอาจเสียหายหรือไม่ตรงเวอร์ชัน)"
+ },
+ {
+  "name": "[desktop] retry after failure loads 11 districts",
+  "status": "PASS",
+  "detail": "ขอบเขต: โหลดขอบเขตครบ 11 อำเภอ ของเพชรบูรณ์"
+ },
+ {
+  "name": "[mobile] national data failure: error + retry shown, map still usable",
+  "status": "PASS",
+  "detail": "ขอบเขต: โหลดข้อมูลจังหวัดไม่สำเร็จ: เชื่อมต่อไม่ได้ (data/provinces.geojson)"
+ },
+ {
+  "name": "[desktop] all tiles fail: tile status separate, boundaries still shown, retry offered",
+  "status": "PASS",
+  "detail": "แผนที่พื้นฐาน: โหลดไม่สำเร็จ (24 ภาพ) — ขอบเขตจังหวัดและอำเภอยังใช้งานได้ ตรวจสอบอินเทอร์เน็ตแล้วลองใหม่"
+ },
+ {
+  "name": "[desktop] tile retry recovers",
+  "status": "PASS",
+  "detail": "แผนที่พื้นฐาน: โหลดแล้ว (24 ภาพ)"
+ },
+ {
+  "name": "[desktop] partial tile failure: tile status separate, boundaries still shown, retry offered",
+  "status": "PASS",
+  "detail": "แผนที่พื้นฐาน: โหลดไม่ครบบางส่วน (สำเร็จ 18 ล้มเหลว 6 ภาพ)"
+ },
+ {
+  "name": "[360x740] no horizontal overflow (map+explore), controls >=44px, map has size",
+  "status": "PASS",
+  "detail": "([360, 360], [360, 360], [], [360, 429])"
+ },
+ {
+  "name": "[390x844] no horizontal overflow (map+explore), controls >=44px, map has size",
+  "status": "PASS",
+  "detail": "([390, 390], [390, 390], [], [390, 490])"
+ },
+ {
+  "name": "[412x915] no horizontal overflow (map+explore), controls >=44px, map has size",
+  "status": "PASS",
+  "detail": "([412, 412], [412, 412], [], [412, 531])"
+ },
+ {
+  "name": "[844x390] no horizontal overflow (map+explore), controls >=44px, map has size",
+  "status": "PASS",
+  "detail": "([844, 844], [844, 844], [], [844, 320])"
+ },
+ {
+  "name": "[1440x900] no horizontal overflow (map+explore), controls >=44px, map has size",
+  "status": "PASS",
+  "detail": "([1440, 1440], [1440, 1440], [], [1060, 834])"
+ },
+ {
+  "name": "[mobile] rotate portrait->landscape (viewport resize emulation): Thailand still fully visible in national view",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[desktop] Tab reaches mapBtn, exploreBtn, search, reset, province/district selects",
+  "status": "PASS",
+  "detail": "['mapBtn', 'exploreBtn', 'q', 'resetBtn', 'map', 'leaflet-control-zoom-in', 'leaflet-control-zoom-out', 'A', 'A', 'provSel', 'originSel', 'destSel', 'showProvLabels', 'A']"
+ },
+ {
+  "name": "[desktop] focus indicator present (outline) on focused control",
+  "status": "PASS",
+  "detail": ""
+ },
+ {
+  "name": "[desktop] works under /project77/ subpath (relative paths)",
+  "status": "PASS",
+  "detail": "['index.html', 'css/style.css', 'js/app.js', 'data/province-index.json', 'data/provinces.geojson']"
+ },
+ {
+  "name": "INFO transfer sizes",
+  "status": "INFO",
+  "detail": "{\"initial_bytes\": 2369453, \"initial_gzip6_est\": 655588, \"files\": {\"index.html\": 6656, \"css/style.css\": 4732, \"js/app.js\": 31979, \"data/province-index.json\": 29486, \"data/provinces.geojson\": 2296600}, \"init_seconds_localhost\": 0.77, \"bangkok_district_bytes\": 51621, \"bangkok_seconds_localhost\": 0.27}"
+ },
+ {
+  "name": "Live OSM tiles from tile.openstreetmap.org",
+  "status": "NOT TESTED",
+  "detail": "OSM unreachable from sandbox; tiles were stubbed/aborted so base-map rendering and alignment of boundaries with real roads were never seen"
+ },
+ {
+  "name": "Live unpkg (Leaflet SRI) and GitHub Pages deployment",
+  "status": "NOT TESTED",
+  "detail": "network allowlist excludes unpkg.com and github.io; Leaflet served from npm copy (hashes match)"
+ },
+ {
+  "name": "Real Android / iOS devices; Safari, Firefox",
+  "status": "NOT TESTED",
+  "detail": "Chromium emulation only"
+ },
+ {
+  "name": "Screen reader (TalkBack/VoiceOver) announcements",
+  "status": "NOT TESTED",
+  "detail": "aria-live regions and combobox roles implemented but not exercised with assistive technology"
+ }
+]

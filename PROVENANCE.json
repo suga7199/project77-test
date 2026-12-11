@@ -1,0 +1,58 @@
+{
+ "project": "Project 77",
+ "milestone": "M02 Thailand Foundation v0.2",
+ "date": "2026-12-11",
+ "sources": {
+  "boundaries": {
+   "repo": "https://github.com/GeoThai/boundaries",
+   "tag": "v2026.12.7",
+   "commit": "ee8004c272f8586ebb95bd9c4eceaab56038c628",
+   "provinces_sha256": "26741e78228724f03f39c35648027034c75faaeb4fed6db0cb0b44e517a93eac",
+   "districts_sha256": "6c52e6c12bccdb7abeb67216f0dd28d3a6d4342b9d93e270e37b2f546def6d75",
+   "upstream_generated_at": "2026-12-07T13:59:36.409Z",
+   "upstream_simplify": "weighted 5% keep-shapes",
+   "upstream_original": [
+    {
+     "id": "ocha-cod-ab-tha",
+     "url": "https://data.humdata.org/dataset/d24bdc45-eb4c-4e3d-8b16-44db02667c27/resource/10dde461-b781-4904-9559-7deb3e960913/download/tha_admin_boundaries.shp.zip",
+     "sha256": "cc62b47b3d38a83b958673c3dc6ec888326180aa437b2cd9224d7a8b1eff64aa",
+     "as_of": "2026-01-26",
+     "license": "CC-BY-3.0-IGO"
+    }
+   ]
+  },
+  "names_codes": {
+   "repo": "https://github.com/GeoThai/data",
+   "commit": "4c8338d7502aa25e160c705491a4ce6a87ef5b36",
+   "datapackage_version": "2026.12.7",
+   "note": "no git tag on this commit; pinned by commit"
+  }
+ },
+ "licenses": {
+  "shapes": "CC BY 3.0 IGO (see LICENSE)",
+  "names_codes": "CC BY 4.0 (GeoThai/data)",
+  "basemap": "OpenStreetMap ODbL, attribution required",
+  "leaflet": "BSD-2-Clause"
+ },
+ "changes_by_geothai_upstream": "renamed p-codes to DOPA codes; simplified lines to 5% of points; dissolved district and province shapes from the subdistrict layer",
+ "changes_by_project77": "districts split per province; compact JSON serialisation; province-index.json and manifest.json added; features otherwise verbatim",
+ "build_script": "scripts/build_data.py",
+ "build_script_sha256": "78387b01b68098ba77bf0c5692a4d25ddeac8517a2eb91f57b726c2558e3c3b1",
+ "data_manifest": "data/manifest.json (sha256 and byte size of every generated file)",
+ "m01_extract": {
+  "file": "data/districts-67.geojson",
+  "sha256_in_repo_main": "95434c1fae109bfdb9875657d284bb205eede4c7f2e78f445abc3efd0c645d33",
+  "note": "PROVENANCE.m01.json records 1ad61cfb... (no trailing newline, as in the handoff ZIP). The file in repo main has one extra trailing newline byte (132896 vs 132895 bytes). Parsed JSON is identical; verified by tests/test_data.py. Kept unchanged for regression."
+ },
+ "leaflet": {
+  "version": "1.9.4",
+  "js_sri": "sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=",
+  "css_sri": "sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=",
+  "note": "SRI values in index.html were recomputed from the npm leaflet@1.9.4 package and match."
+ },
+ "validation_limits": [
+  "Province id list was written by hand from the DOPA code scheme; GeoThai/data and GeoThai/boundaries share an author, so district completeness is checked against the same-release reference list, not an independent authority.",
+  "English names are GeoThai/data (DOPA-based) romanisations, not independently verified.",
+  "Geometry is simplified to 5% of points upstream; not for precise boundary work. Not a legal review."
+ ]
+}
